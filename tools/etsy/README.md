@@ -29,6 +29,6 @@ Never connect GHL (or anything else) to the SailAndSeekStudio Printify store.
 | Anniversary sticker | 4618337394 | 4613486460 |
 | Girls Trip sticker | 4618337490 | 4613489848 |
 | Girls Trip badge sticker | 4618331915 | 4613705344 |
-| Christmas at Sea shirt | 4629313846 | new 2026-11-30 |
+| Christmas at Sea shirt | 4629324372 | 4629313846 (duplicate from publish retry) |
 | Christmas at Sea sticker | 4629312085 | new 2026-11-30 |
 | Family Cruise door kit (digital) | 4612761780 | unchanged |

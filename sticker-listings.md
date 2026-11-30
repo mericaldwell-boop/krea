@@ -8,7 +8,7 @@ Three personalized Kiss-Cut stickers. **Live on Etsy** (published Nov 9, 2026), 
 | Anniversary Cruise | `6af21598823b7dd96904f8f9` | `4618337394` | Anniversary Cruise (`4618331767`) |
 | Girls Trip 2027 | `6af21599823b7dd96904f8fc` | `4618337490` | Girls Trip (`4618332403`) |
 | Girls Trip Badge (nautical) | `6af22943823b7dd969050e65` | `4618331915` | Girls Trip Badge (`4618337932`) |
-| Christmas at Sea | `6b0df92d258634bc490aae63` | `4629312085` | Christmas at Sea (`4629313846`) |
+| Christmas at Sea | `6b0df92d258634bc490aae63` | `4629312085` | Christmas at Sea (`4629324372`) |
 
 **Product:** Kiss-Cut Stickers (#400), Printify Choice. Sizes 3" and 4" are on; 2" and 6" are off.
 **Real Printify cost:** 3" **$1.14**, 4" **$1.44**. US shipping **$4.59** first sticker, **$0.09** each extra.

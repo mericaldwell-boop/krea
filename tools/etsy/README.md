@@ -31,4 +31,6 @@ Never connect GHL (or anything else) to the SailAndSeekStudio Printify store.
 | Girls Trip badge sticker | 4618331915 | 4613705344 |
 | Christmas at Sea shirt | 4629324372 | 4629313846 (duplicate from publish retry) |
 | Christmas at Sea sticker | 4629312085 | new 2026-11-30 |
+| Our First Cruise ornament (Christmas night) | 4629362315 | new 2026-12-01 |
+| Our First Cruise ornament (buffalo plaid) | 4629366245 | new 2026-12-01 |
 | Family Cruise door kit (digital) | 4612761780 | unchanged |

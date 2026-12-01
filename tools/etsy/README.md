@@ -33,4 +33,6 @@ Never connect GHL (or anything else) to the SailAndSeekStudio Printify store.
 | Christmas at Sea sticker | 4629312085 | new 2026-11-30 |
 | Our First Cruise ornament (Christmas night) | 4629362315 | new 2026-12-01 |
 | Our First Cruise ornament (buffalo plaid) | 4629366245 | new 2026-12-01 |
+| Family Cruise ornament (Christmas night) | 4629381791 | new 2026-12-01 |
+| Family Cruise ornament (buffalo plaid) | 4629379657 | new 2026-12-01 |
 | Family Cruise door kit (digital) | 4612761780 | unchanged |

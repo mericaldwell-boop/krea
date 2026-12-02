@@ -1,0 +1,212 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Cruise Reveal Kit</title>
+<style>
+@font-face{font-family:Luckiest;src:url(assets/luckiest-guy.ttf)}
+@font-face{font-family:Pacifico;src:url(assets/Pacifico.ttf)}
+@font-face{font-family:Mont;src:url(assets/Montserrat-500.ttf);font-weight:500}
+@font-face{font-family:Mont;src:url(assets/Montserrat-600.ttf);font-weight:600}
+@font-face{font-family:Mont;src:url(assets/Montserrat-700.ttf);font-weight:700}
+@font-face{font-family:Mont;src:url(assets/Montserrat-800.ttf);font-weight:800}
+@font-face{font-family:Mont;src:url(assets/Montserrat-900.ttf);font-weight:900}
+@page{size:8.5in 11in;margin:0}
+:root{--navy:#1b2a4a;--red:#b21c24;--gold:#d6aa50;--teal:#2a9d8f;--coral:#ea6252;--cream:#faf3e6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mont,sans-serif;color:var(--navy)}
+.page{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.cut{position:absolute;left:.25in;right:.25in;border-top:2px dashed #b8b8b8}
+.cutlabel{position:absolute;right:.3in;font:600 8pt Mont;color:#9a9a9a;transform:translateY(-120%)}
+/* boarding pass */
+.pass{position:absolute;left:.25in;width:8in;height:3.55in;border-radius:.18in;overflow:hidden;display:flex;border:2.5px solid var(--navy);background:var(--cream)}
+.main{width:5.95in;height:100%;position:relative}
+.stub{width:2.05in;height:100%;position:relative;border-left:3px dashed var(--navy);background:#fff;padding:.18in .2in}
+.hdr{height:1.18in;position:relative;background-size:cover;background-position:center;display:flex;align-items:center;padding:0 .25in}
+.hdr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,25,50,.80),rgba(15,25,50,.25))}
+.hdr .t{position:relative;z-index:1;color:#fff}
+.hdr .k{font:900 9pt Mont;letter-spacing:.28em;color:var(--gold)}
+.hdr .h{font:23pt Luckiest;line-height:1;letter-spacing:.02em;margin-top:2px}
+.hdr .s{font:13pt Pacifico;color:#fff;margin-top:1px}
+.hdr img{position:absolute;right:.18in;bottom:.14in;height:.5in;z-index:1}
+.body{padding:.14in .25in 0;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:.1in .22in}
+.f .l{font:800 7pt Mont;letter-spacing:.18em;color:var(--coral)}
+.f .v{font:700 11.5pt Mont;color:var(--navy);margin-top:1px;line-height:1.15}
+.f.wide{grid-column:1/-1}
+.f.wide .v{font:18pt Luckiest;letter-spacing:.02em}
+.bar{position:absolute;left:.25in;right:.25in;bottom:.16in;display:flex;justify-content:space-between;align-items:center;font:700 8pt Mont;letter-spacing:.12em;color:var(--navy)}
+.barcode{height:.3in;width:1.9in;background:repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 4px,var(--navy) 4px 5px,transparent 5px 8px,var(--navy) 8px 11px,transparent 11px 12px)}
+.stub .k{font:900 8pt Mont;letter-spacing:.22em;color:var(--red)}
+.stub .h{font:15pt Luckiest;line-height:1.05;margin:.04in 0 .1in}
+.stub .f{margin-bottom:.07in}
+.stub .f .v{font-size:10pt}
+.stub .barcode{width:100%;margin-top:.05in}
+.xmas .main{background:linear-gradient(#fff,#fff)}
+.holly{position:absolute;right:.12in;top:1.25in;font:20pt serif}
+/* sign */
+.sign{background:var(--navy);color:#fff;text-align:center}
+.sign .bg{position:absolute;left:0;right:0;bottom:0;height:5.2in;background:url(assets/night-strip.jpg) center/cover}
+.sign .bg::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--navy),rgba(27,42,74,0) 45%)}
+.sign .in{position:relative;padding-top:.85in}
+.sign .a{font:900 15pt Mont;letter-spacing:.35em;color:var(--gold)}
+.sign .b{font:64pt Luckiest;line-height:.95;margin-top:.15in}
+.sign .c{font:40pt Pacifico;margin-top:.1in}
+.sign .d{font:96pt Luckiest;color:var(--coral);line-height:.9;text-shadow:5px 6px 0 #fff}
+.sign .e{display:inline-block;margin-top:.3in;padding:.12in .35in;border:3px solid var(--gold);border-radius:.6in;font:800 16pt Mont;letter-spacing:.08em;background:rgba(27,42,74,.75)}
+.sign .f2{font:600 13pt Mont;margin-top:.12in;opacity:.95}
+/* countdown + tags */
+.count{position:absolute;left:.5in;right:.5in;top:.45in;height:5.6in;border:4px solid var(--navy);border-radius:.3in;text-align:center;background:var(--cream);overflow:hidden}
+.count .top{background:url(assets/retro-strip.jpg) center/cover;height:1.7in;position:relative}
+.count .top img{position:absolute;left:50%;bottom:.15in;transform:translateX(-50%);height:.9in}
+.count .num{font:120pt Luckiest;color:var(--red);line-height:1;margin-top:.12in}
+.count .t1{font:30pt Pacifico;color:var(--navy);margin-top:-.08in}
+.count .t2{font:800 13pt Mont;letter-spacing:.2em;color:var(--teal);margin-top:.08in}
+.tags{position:absolute;left:.5in;right:.5in;top:6.45in;display:grid;grid-template-columns:1fr 1fr;gap:.25in}
+.tag{height:2in;border:3px solid var(--navy);border-radius:.2in;position:relative;background:#fff;padding:.2in .25in .2in .7in}
+.tag::before{content:"";position:absolute;left:.22in;top:50%;width:.22in;height:.22in;margin-top:-.11in;border-radius:50%;border:3px solid var(--navy)}
+.tag .h{font:19pt Luckiest;color:var(--red);line-height:1}
+.tag .s{font:14pt Pacifico;color:var(--navy);margin-top:.02in}
+.tag .ln{font:700 10pt Mont;margin-top:.1in;letter-spacing:.06em}
+.foot{position:absolute;left:0;right:0;bottom:.22in;text-align:center;font:600 8pt Mont;color:#9a9a9a;letter-spacing:.1em}
+</style></head><body>
+
+<!-- PAGE 1: Christmas boarding passes -->
+<div class="page">
+  <div class="pass xmas" style="top:.45in">
+    <div class="main">
+      <div class="hdr" style="background-image:url(assets/night-sky.jpg)">
+        <div class="t"><div class="k">MERRY CHRISTMAS!</div><div class="h">YOU'RE GOING ON A CRUISE!</div><div class="s">Your boarding pass</div></div>
+        <img src="assets/ship-white.png" alt="">
+      </div>
+      <div class="body">
+        <div class="f wide"><div class="l">PASSENGERS</div><div class="v">MIKE &amp; SARAH SMITH</div></div>
+        <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+        <div class="f"><div class="l">DEPARTS</div><div class="v">Miami, FL</div></div>
+        <div class="f"><div class="l">SAIL DATE</div><div class="v">June 14, 2027</div></div>
+        <div class="f"><div class="l">DESTINATION</div><div class="v">Eastern Caribbean</div></div>
+        <div class="f"><div class="l">NIGHTS</div><div class="v">7</div></div>
+        <div class="f"><div class="l">CABIN</div><div class="v">Balcony</div></div>
+      </div>
+      <div class="bar"><span>GATE: CHRISTMAS MORNING &nbsp;•&nbsp; GROUP: FAMILY</span><span class="barcode"></span></div>
+    </div>
+    <div class="stub">
+      <div class="k">BOARDING PASS</div><div class="h">PACK YOUR BAGS!</div>
+      <div class="f"><div class="l">PASSENGERS</div><div class="v">Mike &amp; Sarah</div></div>
+      <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+      <div class="f"><div class="l">SAIL DATE</div><div class="v">06 / 14 / 2027</div></div>
+      <div class="barcode"></div>
+    </div>
+  </div>
+  <div class="cut" style="top:4.28in"></div><div class="cutlabel" style="top:4.28in">✂ CUT HERE</div>
+  <div class="pass xmas" style="top:4.62in">
+    <div class="main">
+      <div class="hdr" style="background-image:url(assets/night-sky.jpg)">
+        <div class="t"><div class="k">MERRY CHRISTMAS!</div><div class="h">YOU'RE GOING ON A CRUISE!</div><div class="s">Your boarding pass</div></div>
+        <img src="assets/ship-white.png" alt="">
+      </div>
+      <div class="body">
+        <div class="f wide"><div class="l">PASSENGERS</div><div class="v">THE SMITH FAMILY</div></div>
+        <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+        <div class="f"><div class="l">DEPARTS</div><div class="v">Port Canaveral, FL</div></div>
+        <div class="f"><div class="l">SAIL DATE</div><div class="v">March 8, 2027</div></div>
+        <div class="f"><div class="l">DESTINATION</div><div class="v">The Bahamas</div></div>
+        <div class="f"><div class="l">NIGHTS</div><div class="v">5</div></div>
+        <div class="f"><div class="l">CABIN</div><div class="v">Ocean View</div></div>
+      </div>
+      <div class="bar"><span>GATE: CHRISTMAS MORNING &nbsp;•&nbsp; GROUP: FAMILY</span><span class="barcode"></span></div>
+    </div>
+    <div class="stub">
+      <div class="k">BOARDING PASS</div><div class="h">PACK YOUR BAGS!</div>
+      <div class="f"><div class="l">PASSENGERS</div><div class="v">The Smiths</div></div>
+      <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+      <div class="f"><div class="l">SAIL DATE</div><div class="v">03 / 08 / 2027</div></div>
+      <div class="barcode"></div>
+    </div>
+  </div>
+  <div class="foot">SAIL &amp; SEEK STUDIO • CRUISE REVEAL KIT • PRINT AT 100% ON 8.5 x 11 CARDSTOCK</div>
+</div>
+
+<!-- PAGE 2: Any-occasion boarding passes -->
+<div class="page">
+  <div class="pass" style="top:.45in">
+    <div class="main">
+      <div class="hdr" style="background-image:url(assets/retro-sky.jpg)">
+        <div class="t"><div class="k">SURPRISE!</div><div class="h">YOU'RE GOING ON A CRUISE!</div><div class="s">Happy Birthday, Sarah!</div></div>
+        <img src="assets/ship-white.png" alt="">
+      </div>
+      <div class="body">
+        <div class="f wide"><div class="l">PASSENGER</div><div class="v">SARAH SMITH</div></div>
+        <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+        <div class="f"><div class="l">DEPARTS</div><div class="v">Galveston, TX</div></div>
+        <div class="f"><div class="l">SAIL DATE</div><div class="v">May 2, 2027</div></div>
+        <div class="f"><div class="l">DESTINATION</div><div class="v">Western Caribbean</div></div>
+        <div class="f"><div class="l">NIGHTS</div><div class="v">6</div></div>
+        <div class="f"><div class="l">CABIN</div><div class="v">Balcony</div></div>
+      </div>
+      <div class="bar"><span>GATE: OPEN ME! &nbsp;•&nbsp; GROUP: VIP</span><span class="barcode"></span></div>
+    </div>
+    <div class="stub">
+      <div class="k">BOARDING PASS</div><div class="h">PACK YOUR BAGS!</div>
+      <div class="f"><div class="l">PASSENGER</div><div class="v">Sarah</div></div>
+      <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+      <div class="f"><div class="l">SAIL DATE</div><div class="v">05 / 02 / 2027</div></div>
+      <div class="barcode"></div>
+    </div>
+  </div>
+  <div class="cut" style="top:4.28in"></div><div class="cutlabel" style="top:4.28in">✂ CUT HERE</div>
+  <div class="pass" style="top:4.62in">
+    <div class="main">
+      <div class="hdr" style="background-image:url(assets/retro-sky.jpg)">
+        <div class="t"><div class="k">SURPRISE!</div><div class="h">YOU'RE GOING ON A CRUISE!</div><div class="s">Happy Anniversary!</div></div>
+        <img src="assets/ship-white.png" alt="">
+      </div>
+      <div class="body">
+        <div class="f wide"><div class="l">PASSENGERS</div><div class="v">MIKE &amp; SARAH SMITH</div></div>
+        <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+        <div class="f"><div class="l">DEPARTS</div><div class="v">Seattle, WA</div></div>
+        <div class="f"><div class="l">SAIL DATE</div><div class="v">Aug 20, 2027</div></div>
+        <div class="f"><div class="l">DESTINATION</div><div class="v">Alaska</div></div>
+        <div class="f"><div class="l">NIGHTS</div><div class="v">7</div></div>
+        <div class="f"><div class="l">CABIN</div><div class="v">Suite</div></div>
+      </div>
+      <div class="bar"><span>GATE: OPEN ME! &nbsp;•&nbsp; GROUP: VIP</span><span class="barcode"></span></div>
+    </div>
+    <div class="stub">
+      <div class="k">BOARDING PASS</div><div class="h">PACK YOUR BAGS!</div>
+      <div class="f"><div class="l">PASSENGERS</div><div class="v">Mike &amp; Sarah</div></div>
+      <div class="f"><div class="l">SHIP</div><div class="v">Ocean Starlight</div></div>
+      <div class="f"><div class="l">SAIL DATE</div><div class="v">08 / 20 / 2027</div></div>
+      <div class="barcode"></div>
+    </div>
+  </div>
+  <div class="foot">SAIL &amp; SEEK STUDIO • CRUISE REVEAL KIT • EDIT THE GREETING FOR ANY OCCASION</div>
+</div>
+
+<!-- PAGE 3: Reveal photo sign -->
+<div class="page sign">
+  <div class="bg"></div>
+  <div class="in">
+    <div class="a">GUESS WHAT?!</div>
+    <div class="b">PACK YOUR<br>BAGS!</div>
+    <div class="c">We're going on a</div>
+    <div class="d">CRUISE!</div>
+    <div class="e">SETTING SAIL: JUNE 14, 2027</div>
+    <div class="f2">Ocean Starlight &nbsp;•&nbsp; Eastern Caribbean</div>
+  </div>
+</div>
+
+<!-- PAGE 4: Countdown + gift tags -->
+<div class="page">
+  <div class="count">
+    <div class="top"><img src="assets/ship-navy.png" alt=""></div>
+    <div class="num">192</div>
+    <div class="t1">sleeps until we set sail!</div>
+    <div class="t2">THE SMITH FAMILY • OCEAN STARLIGHT</div>
+  </div>
+  <div class="tags">
+    <div class="tag"><div class="h">DON'T OPEN 'TIL</div><div class="s">Christmas morning!</div><div class="ln">TO: SARAH &nbsp; FROM: MIKE</div></div>
+    <div class="tag"><div class="h">OPEN ME!</div><div class="s">A surprise awaits…</div><div class="ln">TO: THE KIDS &nbsp; FROM: MOM &amp; DAD</div></div>
+    <div class="tag"><div class="h">ALL ABOARD!</div><div class="s">Your next adventure</div><div class="ln">TO: GRANDMA &nbsp; FROM: ALL OF US</div></div>
+    <div class="tag"><div class="h">BON VOYAGE!</div><div class="s">Pack your swimsuit</div><div class="ln">TO: _______ &nbsp; FROM: _______</div></div>
+  </div>
+  <div class="foot">SAIL &amp; SEEK STUDIO • CRUISE REVEAL KIT • CUT OUT TAGS AND PUNCH A HOLE FOR RIBBON</div>
+</div>
+</body></html>

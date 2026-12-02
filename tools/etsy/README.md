@@ -36,5 +36,7 @@ Never connect GHL (or anything else) to the SailAndSeekStudio Printify store.
 | Family Cruise ornament (Christmas night) | 4629381791 | new 2026-12-01 |
 | Family Cruise ornament (buffalo plaid) | 4629379657 | new 2026-12-01 |
 | Sleigh? We Cruise shirt | 4630200145 | new 2026-12-02 |
+| Honeymoon Cruise ornament (night / plaid) | 4630267910 / 4630258295 | new 2026-12-02 |
+| Anniversary Cruise ornament (night / plaid) | 4630259505 / 4630271248 | new 2026-12-02 |
 | Cruise Reveal Kit (digital, Canva link canva.link/f1w6gl0tmgih7f1) | 4630208625 | new 2026-12-02 |
 | Family Cruise door kit (digital) | 4612761780 | unchanged |

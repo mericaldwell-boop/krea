@@ -39,5 +39,6 @@ Never connect GHL (or anything else) to the SailAndSeekStudio Printify store.
 | Honeymoon Cruise ornament (night / plaid) | 4630267910 / 4630258295 | new 2026-12-02 |
 | Anniversary Cruise ornament (night / plaid) | 4630259505 / 4630271248 | new 2026-12-02 |
 | Ship Happens shirt | 4630925877 | new 2026-12-03 |
+| Resting Beach Face shirt | 4631127682 | new 2026-12-03 |
 | Cruise Reveal Kit (digital, Canva link canva.link/f1w6gl0tmgih7f1) | 4630208625 | new 2026-12-02 |
 | Family Cruise door kit (digital) | 4612761780 | unchanged |

@@ -41,7 +41,7 @@ Copy each part into Fiverr exactly where it says. Character limits are already c
 
 ---
 
-## Step 3: Description (about 1,050 of 1,200 characters)
+## Step 3: Description (about 900 of 1,200 characters)
 
 > **Your AI art looks great on screen. Let's make it look great on a shirt.**
 >
